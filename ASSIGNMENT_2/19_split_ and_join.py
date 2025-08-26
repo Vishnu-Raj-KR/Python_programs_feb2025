@@ -1,0 +1,5 @@
+t=input("Enter the string  :")
+word=t.split()
+joined="_".join(word)
+print("Split words  :",word)
+print("Join words  :",joined)
